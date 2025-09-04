@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EdenBio — Natural Wallcoverings Since 1999</title>
+  <meta name="description" content="EdenBio crafts eco‑friendly, natural wallcoverings that create healthier indoor spaces. Since 1999." />
+  <meta property="og:title" content="EdenBio — Natural Wallcoverings Since 1999" />
+  <meta property="og:description" content="Eco‑friendly, natural wallcoverings for healthier indoor spaces. Since 1999." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0b874b" />
+  <link rel="icon" href="/favicon.ico" />
+  <style>
+    :root {
+      /* TODO: set to your CI green if different */
+      --brand: #0b874b;
+      --text: #0f172a; /* slate-900 */
+      --muted: #475569; /* slate-600 */
+      --line: #e2e8f0;  /* slate-200 */
+      --bg: #ffffff;    /* pure white */
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    .btn {
+      display: inline-block; padding: 14px 20px; border-radius: 999px; text-decoration: none;
+      background: var(--brand); color: white; font-weight: 600; letter-spacing: .2px;
+      transition: transform .15s ease, box-shadow .15s ease, opacity .2s ease;
+      box-shadow: 0 6px 20px rgb(11 135 75 / 18%);
+    }
+    .btn:hover { transform: translateY(-1px); }
+
+    header {
+      position: sticky; top: 0; z-index: 50; backdrop-filter: saturate(180%) blur(8px);
+      background: rgba(255,255,255,.72); border-bottom: 1px solid var(--line);
+    }
+    header .bar { display:flex; align-items:center; justify-content:space-between; height:64px; }
+    header nav a { color: var(--muted); text-decoration:none; font-weight:600; margin-left: 18px; }
+    header nav a:hover { color: var(--text); }
+
+    /* HERO */
+    .hero { display:grid; place-items:center; min-height: 86vh; text-align:center; }
+    .hero .logo { width: 220px; max-width: 60vw; height: auto; filter: drop-shadow(0 8px 28px rgba(0,0,0,.06)); }
+    .hero h1 { font-size: clamp(28px, 6vw, 44px); line-height: 1.15; margin: 20px 0 10px; letter-spacing: .2px; }
+    .hero p { color: var(--muted); margin: 0 0 28px; font-size: clamp(16px, 2.6vw, 18px); }
+
+    /* STATS */
+    .stats { padding: 56px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .stats-grid { display:grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .stat { text-align:center; padding: 12px; }
+    .stat .num { font-size: clamp(28px, 4.8vw, 40px); font-weight: 800; letter-spacing: .5px; color: var(--brand); }
+    .stat .label { color: var(--muted); font-weight: 600; }
+
+    /* PRODUCTS */
+    .section { padding: 64px 0; }
+    .section h2 { font-size: clamp(22px, 4.8vw, 32px); margin: 0 0 12px; }
+    .section p.lead { color: var(--muted); margin-top: 0; }
+    .grid { display:grid; gap: 18px; grid-template-columns: repeat(12, 1fr); }
+    .card { grid-column: span 12; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; background: white; }
+    .card .img { aspect-ratio: 4 / 3; background: linear-gradient(135deg, #f8fafc, #eef2f7); display:grid; place-items:center; color: var(--muted); font-weight:600; }
+    .card .body { padding: 18px; }
+    .card h3 { margin: 0 0 8px; font-size: 18px; }
+    .card p { margin: 0 0 14px; color: var(--muted); }
+
+    @media (min-width: 720px) {
+      .card { grid-column: span 6; }
+    }
+    @media (min-width: 1024px) {
+      .card { grid-column: span 3; }
+    }
+
+    /* PARTNERS */
+    .logos { display:grid; grid-template-columns: repeat(5, 1fr); gap: 14px; align-items:center; }
+    .logos .ph { height: 56px; border:1px dashed var(--line); border-radius: 12px; display:grid; place-items:center; color: var(--muted); font-size: 12px; }
+
+    /* CONTACT */
+    .contact { text-align:center; padding: 80px 0; border-top: 1px solid var(--line); }
+    .contact .pill { display:inline-flex; gap: 10px; align-items:center; padding: 10px 14px; border:1px solid var(--line); border-radius: 999px; margin-top: 14px; color: var(--muted); }
+
+    footer { border-top:1px solid var(--line); padding: 24px 0; color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container bar">
+      <!-- Replace src with your CI logo path (white-background/standard version) -->
+      <a href="#top" aria-label="EdenBio Home">
+        <img src="assets/edenbio-ci-white.svg" alt="EdenBio CI" style="height:32px; width:auto;" />
+      </a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero container" aria-label="Hero">
+      <!-- Centerpiece CI logo (big) -->
+      <img class="logo" src="assets/edenbio-ci-white.svg" alt="EdenBio — Natural Wallcoverings" />
+      <h1>Natural Wallcoverings Since 1999</h1>
+      <p>Eco‑friendly finishes crafted from natural materials for healthier indoor living.</p>
+      <a class="btn" href="#contact">Partner with EdenBio</a>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats" aria-label="Key Figures">
+      <div class="container stats-grid">
+        <div class="stat">
+          <div class="num">1999</div>
+          <div class="label">Founded in Korea</div>
+        </div>
+        <div class="stat">
+          <div class="num">50+</div>
+          <div class="label">Distributor Partners</div>
+        </div>
+        <div class="stat">
+          <div class="num">100%</div>
+          <div class="label">Natural Materials</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section" aria-label="About EdenBio">
+      <div class="container">
+        <h2>About Us</h2>
+        <p class="lead">EdenBio has pioneered eco‑friendly wallcoverings for over 25 years. Using natural materials like hinoki, wormwood, and green tea, we help create sustainable, healthier indoor spaces.</p>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="products" class="section" aria-label="Products">
+      <div class="container">
+        <h2>Product Highlights</h2>
+        <p class="lead">Signature lines crafted from nature — simple, breathable, and beautiful.</p>
+        <div class="grid" style="margin-top: 18px;">
+          <!-- Replace placeholders with actual images; keep alt text meaningful -->
+          <article class="card">
+            <div class="img">Hinoki (편백)</div>
+            <div class="body">
+              <h3>Hinoki Wallcovering</h3>
+              <p>Soothing aroma and naturally antimicrobial properties from Japanese cypress.</p>
+              <a class="btn" href="#contact">Learn More</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="img">Wormwood (쑥)</div>
+            <div class="body">
+              <h3>Wormwood Wallcovering</h3>
+              <p>Traditional herb‑based fibers offering calm, natural texture and comfort.</p>
+              <a class="btn" href="#contact">Learn More</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="img">Green Tea (녹차)</div>
+            <div class="body">
+              <h3>Green Tea Wallcovering</h3>
+              <p>Tea leaf essence adds freshness with gentle, nature‑inspired tones.</p>
+              <a class="btn" href="#contact">Learn More</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="img">Forest Bathing</div>
+            <div class="body">
+              <h3>Forest Bathing Series</h3>
+              <p>Inspired by Shinrin‑yoku — a serene palette and breathable composition.</p>
+              <a class="btn" href="#contact">Learn More</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARTNERS (optional) -->
+    <section class="section" aria-label="Partners">
+      <div class="container">
+        <h2>Our Partners</h2>
+        <p class="lead">Trusted by retailers and project partners worldwide.</p>
+        <div class="logos" style="margin-top: 14px;">
+          <div class="ph">Logo</div>
+          <div class="ph">Logo</div>
+          <div class="ph">Logo</div>
+          <div class="ph">Logo</div>
+          <div class="ph">Logo</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact" aria-label="Contact">
+      <div class="container">
+        <h2>Let’s Work Together</h2>
+        <p class="lead">Tell us about your project. We’ll get back within 1–2 business days.</p>
+        <p style="margin: 20px 0 28px;">
+          <a class="btn" href="mailto:info@edenwp.com?subject=EdenBio%20Website%20Inquiry">Email Us</a>
+        </p>
+        <div class="pill">
+          <span>📧 info@edenwp.com</span>
+          <span>•</span>
+          <span>☎︎ +82-2-000-0000</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex; align-items:center; justify-content:space-between; gap: 12px;">
+      <small>© <span id="y"></span> EdenBio. All rights reserved.</small>
+      <small><a href="#top" style="text-decoration:none; color:var(--muted);">Back to top ↑</a></small>
+    </div>
+  </footer>
+
+  <script>
+    // Copyright year
+    document.getElementById('y').textContent = new Date().getFullYear();
+
+    // Smooth scroll for in‑page anchors (basic)
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        const id = a.getAttribute('href');
+        const el = document.querySelector(id);
+        if (el) {
+          e.preventDefault();
+          window.scrollTo({ top: el.offsetTop - 60, behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
